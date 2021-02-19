@@ -1,4 +1,4 @@
-This script uses environment variables to prevent sensitive information from being exposed in code. This is recommended for local development and is required for production deployments.
+This sample Python script uses environment variables to prevent sensitive information from being exposed in code. This is recommended for local development and is required for production deployments.
 
 ```
 import os
