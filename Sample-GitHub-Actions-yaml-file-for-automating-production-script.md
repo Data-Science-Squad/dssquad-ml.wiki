@@ -2,9 +2,9 @@ This sample `.yml` is a production asset that triggers a GitHub Action to automa
 
 The file must be located in the `.github/workflows/` directory, e.g. `.github/workflows/model_run.yml`.
 
-```
-# .github/workflows/model_run.yml
+`.github/workflows/model_run.yml`
 
+```
 name: Neptune actions
 
 on:
