@@ -17,7 +17,6 @@ git push origin firstname_lastname_dev
 ```
 
 Once the ML model is finalized and ready for production, a team member should create another branch that includes the production scripts.
-Once you've developed a feature that needs to pushed into production (e.g. production script for retraining the model), push the new feature branch using the following:
 
 ```
 git checkout main
