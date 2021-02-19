@@ -5,14 +5,14 @@ The file must be located in the `.github/workflows/` directory, e.g. `.github/wo
 `.github/workflows/model_run.yml`
 
 ```
-name: Neptune actions
+name: Run ML Model
 
 on:
   push:
-    branches: [master]
+    branches: [main]
 
 jobs:
-  compare-experiments:
+  run-model:
     runs-on: ubuntu-latest
     strategy:
       matrix:
@@ -30,10 +30,10 @@ jobs:
       - name: Checkout main branch
         uses: actions/checkout@v2
         with:
-          ref: master
+          ref: main
 
       - name: Setup main branch environment and run experiment
-        id: experiment_main
+        id: run_main
         run: |
           pip install -r requirements.txt
           export NEPTUNE_EXPERIMENT_TAG_ID=$(uuidgen)
