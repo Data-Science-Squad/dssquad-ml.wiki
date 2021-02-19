@@ -1,10 +1,29 @@
-import os
 
+To deploy the machine learning code into production, the Python script should contain the following steps:
+
+1. import libraries
+2. retrieve data from the database
+3. fit the model
+4. generate predictions
+5. log metrics in the Neptune project
+6. close database connection
+
+### Secure database connections
+
+```
+db_uid = os.getenv('DB_USERNAME')
+db_pwd = os.getenv('DB_PASSWORD')
+
+import mysql.connector
+cnx = mysql.connector.connect(user=db_uid, password=db_pwd, database='caskey5_buffaloCrime')
+cnx.close()
+```
+
+```
+import os
 import lightgbm as lgb
-import matplotlib.pyplot as plt
 import neptune
 from neptunecontrib.monitoring.lightgbm import neptune_monitor
-from scikitplot.metrics import plot_roc, plot_confusion_matrix, plot_precision_recall
 from sklearn.datasets import load_wine
 from sklearn.metrics import f1_score, accuracy_score
 from sklearn.model_selection import train_test_split
@@ -71,3 +90,5 @@ neptune.log_image('performance charts', fig_pr)
 # Handle CI pipeline details
 if os.getenv('CI') == "true":
     neptune.append_tag('ci-pipeline', os.getenv('NEPTUNE_EXPERIMENT_TAG_ID'))
+
+```
