@@ -1,4 +1,4 @@
-The `requirements.txt` file is a production asset that definies the dependencies needed to run the production Python scripts. 
+The `requirements.txt` file is a production asset that defines the dependencies needed to run the production Python scripts. 
 
 ```
 # requirements.txt
