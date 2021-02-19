@@ -8,7 +8,7 @@ To deploy the machine learning code into production, a Python script containing 
 5. log metrics in the Neptune project
 6. close database connection
 
-For example, a production script named `train.py` would take the following structure:
+For example, a production pseudo-script named `train.py` would take the following structure:
 
 ```
 import pandas
