@@ -1,4 +1,4 @@
-This sample `.yml` is a production asset that triggers a GitHub Action to automatically run a production Python script (e.g. `train.py`) whenever a `git push` is made to the main branch. This enables automatic model training and inference in production.
+This sample `.yml` file is a production asset that triggers a GitHub Action to automatically run a production Python script (e.g. `train.py`) whenever a `git push` is made to the main branch. This enables automatic model training and inference in production.
 
 The file must be located in the `.github/workflows/` directory, e.g. `.github/workflows/model_run.yml`.
 
